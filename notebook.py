@@ -9,9 +9,9 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
 
-# ----------------------------
+# ---------------------------
 # Load Data
-# ----------------------------
+# ---------------------------
 train_df = pd.read_csv("train.csv")
 test_df = pd.read_csv("test.csv")
 
